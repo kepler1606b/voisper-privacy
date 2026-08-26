@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voisper — Privacy Policy</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1815; --muted: #5f5952;
+    --rule: #e2ddd5; --accent: #2b47cc; --card: #f7f4ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #131211; --fg: #f2efe9; --muted: #a8a29b;
+      --rule: #2e2b28; --accent: #7d97ff; --card: #1f1d1b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem 5rem;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  .mark { display: flex; gap: 5px; align-items: flex-end; height: 34px; margin-bottom: 1.25rem; }
+  .mark i { display: block; background: var(--accent); border-radius: 99px; }
+  .mark i:nth-child(1) { width: 8px; height: 34px; }
+  .mark i:nth-child(2) { width: 8px; height: 24px; }
+  .mark i:nth-child(3) { width: 6px; height: 26px; margin-left: 4px; }
+  .mark i:nth-child(4) { width: 6px; height: 18px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .35rem; letter-spacing: -.02em; }
+  .updated { color: var(--muted); font-size: .9rem; margin: 0 0 2rem; }
+  h2 { font-size: 1.2rem; margin: 2.25rem 0 .6rem; letter-spacing: -.01em; }
+  p, li { color: var(--muted); }
+  p { margin: .6rem 0; }
+  ul { margin: .6rem 0; padding-left: 1.15rem; }
+  li { margin: .4rem 0; }
+  strong { color: var(--fg); font-weight: 600; }
+  a { color: var(--accent); }
+  .lede {
+    background: var(--card); border-radius: 12px;
+    padding: 1.1rem 1.25rem; margin: 0 0 .5rem;
+  }
+  footer {
+    margin-top: 3rem; padding-top: 1.25rem;
+    border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <h1>Voisper Privacy Policy</h1>
+  <p class="updated">Last updated: August 2026</p>
+
+  <p class="lede">Voisper records conversations you start, turns them into transcripts and summaries, and stores everything on your phone. This page says exactly where your data goes and how to delete it. The same policy is shown inside the app under <strong>Settings &rarr; Privacy policy</strong>.</p>
+
+  <h2>What leaves your phone</h2>
+  <p>When a recording finishes, the audio is sent to the AI server that powers the app so it can be processed. That server passes your data to external AI providers for live processing:</p>
+  <ul>
+    <li><strong>Audio</strong> is transcribed by <strong>Groq</strong> or <strong>OpenAI</strong> (Whisper).</li>
+    <li><strong>The transcript text</strong> is summarized by <strong>Anthropic</strong> (Claude).</li>
+    <li><strong>The short recap text</strong> may be turned into speech by <strong>ElevenLabs</strong> or <strong>OpenAI</strong>.</li>
+  </ul>
+  <p>These providers process your recordings and transcripts to deliver the feature and are separate companies with their own privacy policies. Nothing is sent anywhere until you press record, import a link, or use the Explainer.</p>
+
+  <h2>What stays on your phone</h2>
+  <ul>
+    <li>All Voispers, transcripts, summaries, to-dos and quiz cards live in a local database on your device.</li>
+    <li>Raw audio files never leave the phone except for the transcription step above, and most modes delete the audio immediately after transcription.</li>
+    <li>There are no ads, no trackers, and no analytics on your content.</li>
+  </ul>
+
+  <h2>Optional backup account</h2>
+  <p>If you sign in (Apple, Google, or email), your titles, recaps, summaries and transcripts are backed up to a private database row only your account can read, protected by Row Level Security. Audio is never backed up. You can sign out &mdash; or delete the account and everything backed up with it &mdash; at any time from <strong>Settings &rarr; Backup</strong>.</p>
+
+  <h2>Recording other people</h2>
+  <p>Recording someone without their knowledge can be unethical and, in many places, illegal &mdash; some regions require every participant's consent. You are responsible for telling people and getting their consent before recording. Voisper only ever records when you explicitly start it.</p>
+
+  <h2>Deleting your data</h2>
+  <ul>
+    <li>Swipe any Voisper to forget it &mdash; row, transcript, cards, audio, and its backup copy.</li>
+    <li><strong>Settings &rarr; Forget everything</strong> wipes the entire local database immediately. No soft delete.</li>
+    <li><strong>Settings &rarr; Backup &rarr; Delete account</strong> removes your account and every backed-up row.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Voisper is not directed at children under 13, and we do not knowingly collect information from them.</p>
+
+  <h2>Subscriptions</h2>
+  <p>Voisper Plus is billed through your App Store account using Apple's in-app purchase system. Payment details never touch the app. Manage or cancel in your App Store subscription settings; restore on a new phone with the <strong>Restore purchases</strong> button.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes materially, the updated date above will change and the revised policy will appear both here and inside the app.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or requests about your data: <a href="mailto:kepler.1606b@gmail.com">kepler.1606b@gmail.com</a></p>
+
+  <footer>Voisper &middot; Privacy Policy</footer>
+</main>
+</body>
+</html>
